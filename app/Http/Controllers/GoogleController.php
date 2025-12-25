@@ -51,6 +51,7 @@ public function github_callback()
 // GOOGLE
 
 public function google_redirect()
+
     {
         // Use stateless() for local dev
         return Socialite::driver('google')->stateless()->redirect();
